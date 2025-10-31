@@ -1,0 +1,161 @@
+/* 
+.custom-quill .ql-editor.ql-blank::before {
+  color: #989898 !important;
+
+}
+
+.custom-quill .ql-container.ql-snow {
+  border: 1px solid rgb(158, 158, 158) !important;
+  background-color: transparent !important;
+  color: #f9fafb !important; 
+  margin-top: 15px;
+}
+
+.custom-quill .ql-toolbar.ql-snow {
+  border: none !important;
+  background-color: transparent !important;
+  padding: 4px 0 !important;
+}
+
+.custom-quill .ql-editor {
+  background-color: transparent !important;
+  color: #fff !important;
+  min-height: 100px;
+  font-size: 0.95rem;
+}
+
+.custom-quill .ql-container.ql-snow:focus-within {
+  border: 1px solid gainsboro;
+  box-shadow: none !important;
+}
+
+.custom-quill .ql-toolbar button{
+  color: rgb(165, 165, 165) !important;
+
+}
+
+
+.custom-quill .ql-toolbar button:hover,
+.custom-quill .ql-toolbar button.ql-active {
+  background-color: none !important; 
+  border-radius: 6px;
+  
+  color: rgb(215, 211, 211) !important;
+
+}
+
+
+.custom-quill .ql-picker,
+.custom-quill .ql-picker-label,
+.custom-quill .ql-picker-item {
+  color: #fff !important;
+}
+
+
+.custom-quill .ql-picker-options {
+  background-color: #0f172a !important;
+  border: none !important;
+}
+
+.custom-quill .ql-picker-item:hover,
+.custom-quill .ql-picker-item.ql-selected {
+  background-color: none !important;
+  color: #ffffff !important;
+}
+ */
+
+
+ /* RichTextEditor.css */
+.custom-quill .ql-editor.ql-blank::before {
+  color: #989696 !important;
+}
+
+/* Remove borders and background */
+.custom-quill .ql-container.ql-snow {
+  border: 1px solid rgb(158, 158, 158) !important;
+  /* background-color: transparent !important; */
+  color: #f9fafb !important;
+  margin-top: 15px;
+  height: 130px;
+  padding-bottom: 10px;
+}
+
+/* Toolbar clean look */
+.custom-quill .ql-toolbar.ql-snow {
+  border: none !important;
+  /* background-color: transparent !important; */
+  padding: 4px 0 !important;
+}
+
+/* Editor text area */
+.custom-quill .ql-editor {
+  background-color: transparent !important;
+  color: #fff !important;
+  min-height: 100px;
+  font-size: 0.95rem;
+}
+
+/* Remove focus border glow */
+.custom-quill .ql-container.ql-snow:focus-within {
+  border: 1px solid gainsboro;
+  box-shadow: none !important;
+}
+/* * Default toolbar button style */
+.custom-quill .ql-toolbar button {
+  color: #cbd5e1 !important;  /* Slate-300 color */
+  transition: all 0.2s ease;
+}
+
+/* Hover aur active states */
+.custom-quill .ql-toolbar button:hover,
+.custom-quill .ql-toolbar button.ql-active {
+  color: #3b82f6 !important;  /* Blue-500 on hover/active */
+  background: transparent !important;
+}
+
+/* Dropdown picker color fixes */
+.custom-quill .ql-picker,
+.custom-quill .ql-picker-label,
+.custom-quill .ql-picker-item {
+  color: #fff !important;
+}
+
+/* Dropdown background + text */
+.custom-quill .ql-picker-options {
+  /* background-color: #0f172a !important; */
+  border: none !important;
+}
+
+.custom-quill .ql-picker-item:hover,
+.custom-quill .ql-picker-item.ql-selected {
+  background-color: none !important;
+  color: #ffffff !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .custom-quill .ql-toolbar {
+    padding: 8px 0 !important;
+  }
+  
+  .custom-quill .ql-toolbar .ql-formats {
+    margin-right: 8px !important;
+  }
+  
+  .custom-quill .ql-editor {
+    min-height: 120px;
+    font-size: 16px; /* Better for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-quill .ql-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  
+  .custom-quill .ql-toolbar .ql-formats {
+    margin-bottom: 4px;
+  }
+}
